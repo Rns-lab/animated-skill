@@ -6,6 +6,7 @@ One Claude skill, `/animated`, for short animations made in code (no footage). W
 2. agrees the key frames,
 3. builds and renders an MP4.
 
+It also lists three external engines (manim, animate.css, hyperframes), installed on demand.
 It covers 11 quick single-scene styles (minimalistic, low-poly, minecraft, kurzgesagt, 3D cartoon, stick figure, map route, graph, breakdown, dan-koe) and 8 full-story styles (cut paper, crosshatch, riso, sketchbook, math, pixel, isometric, custom).
 
 ## Use it
